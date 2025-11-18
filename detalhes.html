@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes da Moto</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+</head>
+
+<body class="detalhes-body">
+
+<header class="det-header">
+    <a href="index.html" class="det-logo-link">
+        <img src="imagens/banana moto logo.png" class="det-logo" alt="Banana Motos">
+    </a>
+    <h1 class="det-title">Banana Motos</h1>
+</header>
+
+<main class="det-container">
+
+    <section class="det-gallery">
+        <img id="foto-principal" src="imagens/yamaha/mt-07 moto.webp" class="det-foto-principal">
+
+        <div class="det-miniaturas">
+            <img src="imagens/yamaha/mt07 2.jpeg" class="mini" onclick="trocarImagem(this)">
+            <img src="imagens/yamaha/mt07-3.jpeg" class="mini" onclick="trocarImagem(this)">
+            <img src="imagens/yamaha/mt-07 moto.webp" class="mini" onclick="trocarImagem(this)">
+        </div>
+    </section>
+
+    <section class="det-info">
+
+        <h1 id="det-nome-moto">NOME DA MOTO</h1>
+        <p class="det-subtitulo">2023 · FLEX</p>
+
+        <div class="det-preco-card">
+            <p class="preco-titulo">VALOR DE VENDA:</p>
+            <p id="preco-moto" class="det-preco">R$ 0.000,00</p>
+        </div>
+
+        <div class="det-form-card">
+            <h3>Informações adicionais</h3>
+
+            <ul class="det-infos-lista"></ul>
+
+            <button class="btn-whats">
+                Contato via WhatsApp
+            </button>
+        </div>
+
+    </section>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
